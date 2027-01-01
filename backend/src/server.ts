@@ -33,8 +33,7 @@ const corsOptions: cors.CorsOptions = {
 
 // 1. CORS must come BEFORE routes (and before express.json())
 app.use(cors(corsOptions));
-// Note: If backend/package.json uses Express 5, replace '*' with '/{*splat}'
-app.options('*', cors(corsOptions));
+app.options('/{*splat}', cors(corsOptions));
 
 // 2. Body parser
 app.use(express.json());
