@@ -32,7 +32,7 @@ const corsOptions: cors.CorsOptions = {
   optionsSuccessStatus: 204,
 };
 
-// 1. CORS must come BEFORE routes (and before express.json())
+
 app.use(cors(corsOptions));
 app.options('/{*splat}', cors(corsOptions));
 
